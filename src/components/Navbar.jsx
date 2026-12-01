@@ -57,6 +57,7 @@ const Navbar = () => {
               <input
                 type="text"
                 placeholder="Search algorithms..."
+                aria-label="Search algorithms"
                 value={searchQuery}
                 onChange={handleSearch}
                 className="w-64 px-4 py-2 pl-10 text-white border rounded-lg shadow-lg bg-gray-900/50 focus:outline-none focus:ring-2 focus:ring-sky-500 border-sky-500/20 shadow-sky-500/10 backdrop-blur-sm"
@@ -94,6 +95,7 @@ const Navbar = () => {
 
             <button
               onClick={() => setShowMobileSidebar(true)}
+              aria-label="Explore algorithms menu"
               className="px-4 py-2 font-medium border rounded-lg text-sky-400 
               bg-[linear-gradient(110deg,#041b36,45%,#0c7bb8,55%,#041b36)] 
               bg-[length:200%_100%] animate-shimmer 

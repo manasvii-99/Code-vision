@@ -2,7 +2,6 @@ import { useState } from "react";
 import { FloatingDock } from "./ui/floating-dock";
 import { Link } from "react-router-dom";
 import { motion, AnimatePresence } from "motion/react";
-import PropTypes from "prop-types"; // Add PropTypes import
 
 const Footer = () => {
   // Add state for modals
@@ -286,13 +285,6 @@ const PolicyModal = ({ title, content, onClose }) => {
       </motion.div>
     </motion.div>
   );
-};
-
-// Add PropTypes validation for PolicyModal
-PolicyModal.propTypes = {
-  title: PropTypes.string.isRequired,
-  content: PropTypes.node.isRequired,
-  onClose: PropTypes.func.isRequired,
 };
 
 // Add placeholder content - Fix unescaped entities

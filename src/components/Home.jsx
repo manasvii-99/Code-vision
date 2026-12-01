@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
-import PropTypes from "prop-types";
 import Footer from "./Footer";
 import { Cover } from "./ui/cover";
 import { TextGenerateEffect } from "./ui/text-generate-effect";
@@ -285,21 +284,6 @@ const AlgorithmCategory = ({
       </CardBody>
     </CardContainer>
   );
-};
-
-// Add PropTypes validation
-AlgorithmCategory.propTypes = {
-  title: PropTypes.string.isRequired,
-  description: PropTypes.string.isRequired,
-  icon: PropTypes.node.isRequired,
-  path: PropTypes.string.isRequired,
-  color: PropTypes.string.isRequired,
-  algorithms: PropTypes.arrayOf(
-    PropTypes.shape({
-      id: PropTypes.string.isRequired,
-      name: PropTypes.string.isRequired,
-    })
-  ).isRequired,
 };
 
 const Home = () => {

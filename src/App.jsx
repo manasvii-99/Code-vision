@@ -1,6 +1,5 @@
 import { lazy, Suspense } from "react";
 import { Routes, Route, Link } from "react-router-dom";
-import { Helmet } from "react-helmet";
 import Layout from "./components/Layout";
 import ErrorBoundary from "./components/ErrorBoundary";
 
@@ -43,55 +42,53 @@ const App = () => {
 
   return (
     <div className="flex flex-col w-screen">
-      <Helmet>
-        {/* Basic Meta Tags */}
-        <title>
-          Code Vision - Interactive Algorithm Visualization Platform
-        </title>
-        <meta
-          name="description"
-          content="Visualize and learn algorithms through interactive animations. Compare algorithm performance in real-time with our unique Race Mode."
-        />
-        <meta
-          name="keywords"
-          content="algorithm visualization, sorting algorithms, searching algorithms, data structures, computer science, educational tool"
-        />
+      {/* Basic Meta Tags */}
+      <title>
+        Code Vision - Interactive Algorithm Visualization Platform
+      </title>
+      <meta
+        name="description"
+        content="Visualize and learn algorithms through interactive animations. Compare algorithm performance in real-time with our unique Race Mode."
+      />
+      <meta
+        name="keywords"
+        content="algorithm visualization, sorting algorithms, searching algorithms, data structures, computer science, educational tool"
+      />
 
-        {/* Open Graph Meta Tags */}
-        <meta
-          property="og:title"
-          content="Code Vision - Interactive Visualization"
-        />
-        <meta
-          property="og:description"
-          content="Learn algorithms through interactive visualizations and real-time comparisons."
-        />
-        <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://code-vision-five.vercel.app/"
-        />
-        <meta property="og:image" content="/logo.png" />
+      {/* Open Graph Meta Tags */}
+      <meta
+        property="og:title"
+        content="Code Vision - Interactive Visualization"
+      />
+      <meta
+        property="og:description"
+        content="Learn algorithms through interactive visualizations and real-time comparisons."
+      />
+      <meta property="og:type" content="website" />
+      <meta
+        property="og:url"
+        content="https://code-vision-five.vercel.app/"
+      />
+      <meta property="og:image" content="/logo.png" />
 
-        {/* Twitter Card Meta Tags */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Code Vision" />
-        <meta
-          name="twitter:description"
-          content="Interactive algorithm visualization platform for educational purposes."
-        />
-        <meta name="twitter:image" content="/logo.png" />
+      {/* Twitter Card Meta Tags */}
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content="Code Vision" />
+      <meta
+        name="twitter:description"
+        content="Interactive algorithm visualization platform for educational purposes."
+      />
+      <meta name="twitter:image" content="/logo.png" />
 
-        {/* Canonical URL */}
-        <link
-          rel="canonical"
-          href="https://code-vision-five.vercel.app/"
-        />
+      {/* Canonical URL */}
+      <link
+        rel="canonical"
+        href="https://code-vision-five.vercel.app/"
+      />
 
-        <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-      </Helmet>
+      <script type="application/ld+json">
+        {JSON.stringify(structuredData)}
+      </script>
       <ErrorBoundary>
         <Suspense
           fallback={

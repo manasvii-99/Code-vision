@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Helmet } from "react-helmet";
 import Seo from "./Seo";
 
 const FAQ = () => {
@@ -57,9 +56,7 @@ const FAQ = () => {
 
   return (
     <div className="max-w-3xl px-4 py-8 mx-auto">
-      <Helmet>
-        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
-      </Helmet>
+      <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
 
       <Seo
         title="Frequently Asked Questions"

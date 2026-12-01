@@ -35,10 +35,16 @@ const SearchVisualizer = () => {
   useEffect(() => {
     generateSearchArray();
     if (algorithm) {
-      const formattedAlgo = algorithm
-        .split("-")
-        .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-        .join(" ");
+      const searchSlugMap = {
+        linear: "Linear Search",
+        binary: "Binary Search",
+      };
+      const formattedAlgo =
+        searchSlugMap[algorithm.toLowerCase()] ||
+        algorithm
+          .split("-")
+          .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+          .join(" ");
       setCurrentAlgorithm(formattedAlgo);
     }
   }, [algorithm, generateSearchArray, setCurrentAlgorithm]);

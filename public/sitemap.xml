@@ -7,31 +7,31 @@
       <priority>1.0</priority>
    </url>
    <url>
-      <loc>https://code-vision-five.vercel.app/sorting/bubble</loc>
+      <loc>https://code-vision-five.vercel.app/sorting/bubble-sort</loc>
       <lastmod>2024-05-18</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://code-vision-five.vercel.app/sorting/merge</loc>
+      <loc>https://code-vision-five.vercel.app/sorting/merge-sort</loc>
       <lastmod>2024-05-18</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://code-vision-five.vercel.app/sorting/quick</loc>
+      <loc>https://code-vision-five.vercel.app/sorting/quick-sort</loc>
       <lastmod>2024-05-18</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://code-vision-five.vercel.app/searching/binary</loc>
+      <loc>https://code-vision-five.vercel.app/searching/binary-search</loc>
       <lastmod>2024-05-18</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://code-vision-five.vercel.app/searching/linear</loc>
+      <loc>https://code-vision-five.vercel.app/searching/linear-search</loc>
       <lastmod>2024-05-18</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>

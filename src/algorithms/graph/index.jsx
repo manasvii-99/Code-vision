@@ -392,10 +392,13 @@ export const getGraphAlgorithm = (name) => {
     'dfs': dfs,
     'dijkstra': dijkstra,
     'dijkstras': dijkstra,
+    'dijkstrasalgorithm': dijkstra,
     'prim': prim,
     'prims': prim,
+    'primsalgorithm': prim,
     'kruskal': kruskal,
-    'kruskals': kruskal
+    'kruskals': kruskal,
+    'kruskalsalgorithm': kruskal
   }
 
   const key = name.toLowerCase().replace(/[^a-z]/g, '')

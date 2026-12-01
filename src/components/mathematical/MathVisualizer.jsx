@@ -30,7 +30,7 @@ const MathVisualizer = () => {
   };
   
   const startVisualization = () => {
-    if ((algorithm === 'gcd-(euclidean)' && inputValues.num1 > 0 && inputValues.num2 > 0) || 
+    if (((algorithm === 'gcd-(euclidean)' || algorithm === 'gcd-euclidean') && inputValues.num1 > 0 && inputValues.num2 > 0) || 
         (algorithm === 'sieve-of-eratosthenes' && inputValues.maxNumber > 1) ||
         (algorithm === 'prime-factorization' && inputValues.factorNumber > 1)) {
       setIsAnimating(true);
@@ -44,6 +44,7 @@ const MathVisualizer = () => {
   const renderVisualizer = () => {
     switch (algorithm) {
       case 'gcd-(euclidean)':
+      case 'gcd-euclidean':
         return (
           <EuclideanGCDVisualizer 
             num1={inputValues.num1} 
@@ -79,6 +80,7 @@ const MathVisualizer = () => {
   const getAlgorithmTitle = () => {
     switch (algorithm) {
       case 'gcd-(euclidean)':
+      case 'gcd-euclidean':
         return 'Euclidean Algorithm (GCD)';
       case 'sieve-of-eratosthenes':
         return 'Sieve of Eratosthenes';

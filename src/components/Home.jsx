@@ -311,17 +311,16 @@ const Home = () => {
 
   // Sample algorithms for each category
   const sortingAlgorithms = [
-    { id: "bubble", name: "Bubble Sort" },
-    { id: "merge", name: "Merge Sort" },
-    { id: "quick", name: "Quick Sort" },
-    { id: "heap", name: "Heap Sort" },
+    { id: "bubble-sort", name: "Bubble Sort" },
+    { id: "selection-sort", name: "Selection Sort" },
+    { id: "insertion-sort", name: "Insertion Sort" },
+    { id: "merge-sort", name: "Merge Sort" },
+    { id: "quick-sort", name: "Quick Sort" },
   ];
 
   const searchingAlgorithms = [
-    { id: "linear", name: "Linear Search" },
-    { id: "binary", name: "Binary Search" },
-    { id: "jump", name: "Jump Search" },
-    { id: "interpolation", name: "Interpolation Search" },
+    { id: "linear-search", name: "Linear Search" },
+    { id: "binary-search", name: "Binary Search" },
   ];
 
   const graphAlgorithms = [
@@ -335,7 +334,7 @@ const Home = () => {
     { id: "fibonacci", name: "Fibonacci Sequence" },
     { id: "knapsack", name: "0/1 Knapsack" },
     { id: "lcs", name: "Longest Common Subsequence" },
-    { id: "edit-distance", name: "Edit Distance" },
+    { id: "lis", name: "Longest Increasing Subsequence" },
   ];
 
   const greedyAlgorithms = [

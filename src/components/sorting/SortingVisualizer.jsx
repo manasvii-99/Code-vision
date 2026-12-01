@@ -35,10 +35,19 @@ const SortingVisualizer = () => {
 
   useEffect(() => {
     if (algorithm) {
-      const formattedAlgo = algorithm
-        .split("-")
-        .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-        .join(" ");
+      const sortSlugMap = {
+        bubble: "Bubble Sort",
+        selection: "Selection Sort",
+        insertion: "Insertion Sort",
+        merge: "Merge Sort",
+        quick: "Quick Sort",
+      };
+      const formattedAlgo =
+        sortSlugMap[algorithm.toLowerCase()] ||
+        algorithm
+          .split("-")
+          .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+          .join(" ");
 
       // Always set the algorithm when route changes
       setCurrentAlgorithm(formattedAlgo);

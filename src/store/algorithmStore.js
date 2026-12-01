@@ -26,8 +26,8 @@ const useAlgorithmStore = create((set, get) => ({
       "Kruskal's Algorithm",
     ],
     "Dynamic Programming": ["Fibonacci", "Knapsack", "LIS", "LCS"],
-    // "Greedy Algorithm": ["Activity Selection", "Huffman Coding"],
-    // Backtracking: ["N-Queens", "Sudoku Solver"],
+    "Greedy Algorithm": ["Activity Selection", "Huffman Coding"],
+    Backtracking: ["N-Queens", "Sudoku Solver"],
     "Tree Algorithms": [
       "Tree Traversals",
       "Binary Search Tree",

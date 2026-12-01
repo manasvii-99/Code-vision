@@ -54,7 +54,7 @@ const Footer = () => {
     },
     {
       title: "LinkedIn",
-      href: "www.linkedin.com/in/manasvi-bharti-3a21b0255",
+      href: "https://www.linkedin.com/in/manasvi-bharti-3a21b0255",
       icon: (
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -76,8 +76,8 @@ const Footer = () => {
 
   // Resources links for Footer - add FAQ to the list
   const resourceLinks = [
-    { name: "Sorting Algorithms", path: "/sorting/bubble" },
-    { name: "Searching Algorithms", path: "/searching/linear" },
+    { name: "Sorting Algorithms", path: "/sorting/bubble-sort" },
+    { name: "Searching Algorithms", path: "/searching/linear-search" },
     { name: "Graph Algorithms", path: "/graph/bfs" },
     { name: "Dynamic Programming", path: "/dynamic-programming/fibonacci" },
     { name: "Greedy Algorithms", path: "/greedy-algorithm/activity-selection" },

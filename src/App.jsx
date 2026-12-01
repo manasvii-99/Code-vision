@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Link } from "react-router-dom";
 import { Helmet } from "react-helmet";
 import Layout from "./components/Layout";
 import Home from "./components/Home";
@@ -119,7 +119,23 @@ const App = () => {
             />
             <Route path="race-mode" element={<RaceMode />} />
             <Route path="faq" element={<Faq />} />
-            <Route path="*" element={<Home />} />
+            <Route
+              path="*"
+              element={
+                <div className="flex flex-col items-center justify-center min-h-[70vh] px-4 text-center text-white bg-slate-900">
+                  <h2 className="text-4xl font-bold text-sky-400 mb-3">404</h2>
+                  <p className="text-gray-300 mb-6">
+                    The page you&apos;re looking for doesn&apos;t exist.
+                  </p>
+                  <Link
+                    to="/"
+                    className="px-5 py-2.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-medium transition-colors"
+                  >
+                    Back to Home
+                  </Link>
+                </div>
+              }
+            />
           </Route>
         </Routes>
       </ErrorBoundary>

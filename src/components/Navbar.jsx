@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import useAlgorithmStore from "../store/algorithmStore";
 import MobileSidebar from "./MobileSidebar";
 
@@ -42,11 +42,11 @@ const Navbar = () => {
       <nav className="fixed h-38 md:h-auto top-0 left-0 right-0 bg-slate-900 border-b border-sky-500/20 shadow-lg z-50">
         <div className="container flex flex-col md:flex-row items-center justify-between mx-auto p-4">
           <div>
-            <a href="/">
+            <Link to="/">
               <h1 className="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-600">
                 Code Vision
               </h1>
-            </a>
+            </Link>
             <p className="text-sm italic text-sky-400/80 animate-pulse">
               Watch your code come alive
             </p>

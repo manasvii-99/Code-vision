@@ -300,11 +300,14 @@ const Home = () => {
     { id: "insertion-sort", name: "Insertion Sort" },
     { id: "merge-sort", name: "Merge Sort" },
     { id: "quick-sort", name: "Quick Sort" },
+    { id: "heap-sort", name: "Heap Sort" },
   ];
 
   const searchingAlgorithms = [
     { id: "linear-search", name: "Linear Search" },
     { id: "binary-search", name: "Binary Search" },
+    { id: "jump-search", name: "Jump Search" },
+    { id: "interpolation-search", name: "Interpolation Search" },
   ];
 
   const graphAlgorithms = [

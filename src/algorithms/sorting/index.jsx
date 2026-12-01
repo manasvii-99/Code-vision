@@ -330,6 +330,64 @@ export const quickSort = async (
   return arr;
 };
 
+export const heapSort = async (
+  array,
+  setArray,
+  setCurrentIndex,
+  setCompareIndex,
+  getSpeed,
+  getIsPlaying,
+  isAscending
+) => {
+  const arr = [...array];
+  const n = arr.length;
+
+  const heapify = async (heapSize, rootIndex) => {
+    let extreme = rootIndex;
+    const left = 2 * rootIndex + 1;
+    const right = 2 * rootIndex + 2;
+
+    if (left < heapSize) {
+      if (!getIsPlaying()) await waitForResume(getIsPlaying);
+      setCurrentIndex(extreme);
+      setCompareIndex(left);
+      await new Promise((resolve) => setTimeout(resolve, getDelay(getSpeed())));
+      if (shouldSwap(arr[left], arr[extreme], isAscending)) {
+        extreme = left;
+      }
+    }
+
+    if (right < heapSize) {
+      if (!getIsPlaying()) await waitForResume(getIsPlaying);
+      setCurrentIndex(extreme);
+      setCompareIndex(right);
+      await new Promise((resolve) => setTimeout(resolve, getDelay(getSpeed())));
+      if (shouldSwap(arr[right], arr[extreme], isAscending)) {
+        extreme = right;
+      }
+    }
+
+    if (extreme !== rootIndex) {
+      await animateSwap(arr, rootIndex, extreme, setArray, getSpeed);
+      await heapify(heapSize, extreme);
+    }
+  };
+
+  for (let i = Math.floor(n / 2) - 1; i >= 0; i--) {
+    await heapify(n, i);
+  }
+
+  for (let i = n - 1; i > 0; i--) {
+    if (!getIsPlaying()) await waitForResume(getIsPlaying);
+    await animateSwap(arr, 0, i, setArray, getSpeed);
+    await heapify(i, 0);
+  }
+
+  setCurrentIndex(-1);
+  setCompareIndex(-1);
+  return arr;
+};
+
 export const getSortingAlgorithm = (name) => {
   const algorithms = {
     "bubble-sort": bubbleSort,
@@ -337,6 +395,7 @@ export const getSortingAlgorithm = (name) => {
     "selection-sort": selectionSort,
     "merge-sort": mergeSort,
     "quick-sort": quickSort,
+    "heap-sort": heapSort,
   };
   return algorithms[name];
 };
@@ -347,4 +406,5 @@ export default {
   selectionSort,
   mergeSort,
   quickSort,
+  heapSort,
 };

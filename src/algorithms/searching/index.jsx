@@ -49,10 +49,70 @@ export const binarySearch = async (array, target, setCurrentIndex, getIsPlaying,
   return -1
 }
 
+export const jumpSearch = async (array, target, setCurrentIndex, getIsPlaying, getSpeed) => {
+  const n = array.length
+  if (n === 0) return -1
+
+  const step = Math.floor(Math.sqrt(n))
+  let prev = 0
+  let curr = Math.min(step, n) - 1
+
+  while (array[curr] < target) {
+    if (!getIsPlaying()) await waitForResume(getIsPlaying)
+    setCurrentIndex(curr)
+    await delay(getDelay(getSpeed()))
+
+    prev = curr + 1
+    if (prev >= n) return -1
+    curr = Math.min(prev + step - 1, n - 1)
+  }
+
+  for (let i = prev; i <= curr; i++) {
+    if (!getIsPlaying()) await waitForResume(getIsPlaying)
+    setCurrentIndex(i)
+    await delay(getDelay(getSpeed()))
+    if (array[i] === target) return i
+  }
+
+  return -1
+}
+
+export const interpolationSearch = async (array, target, setCurrentIndex, getIsPlaying, getSpeed) => {
+  let low = 0
+  let high = array.length - 1
+
+  while (low <= high && target >= array[low] && target <= array[high]) {
+    if (!getIsPlaying()) await waitForResume(getIsPlaying)
+
+    if (low === high) {
+      setCurrentIndex(low)
+      await delay(getDelay(getSpeed()))
+      return array[low] === target ? low : -1
+    }
+
+    const pos =
+      low +
+      Math.floor(
+        ((target - array[low]) * (high - low)) / (array[high] - array[low])
+      )
+
+    setCurrentIndex(pos)
+    await delay(getDelay(getSpeed()))
+
+    if (array[pos] === target) return pos
+    if (array[pos] < target) low = pos + 1
+    else high = pos - 1
+  }
+
+  return -1
+}
+
 export const getSearchAlgorithm = (name) => {
   const algorithms = {
     'linear-search': linearSearch,
-    'binary-search': binarySearch
+    'binary-search': binarySearch,
+    'jump-search': jumpSearch,
+    'interpolation-search': interpolationSearch
   }
   return algorithms[name]
 }

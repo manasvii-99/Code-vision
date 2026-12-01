@@ -38,6 +38,8 @@ const SearchVisualizer = () => {
       const searchSlugMap = {
         linear: "Linear Search",
         binary: "Binary Search",
+        jump: "Jump Search",
+        interpolation: "Interpolation Search",
       };
       const formattedAlgo =
         searchSlugMap[algorithm.toLowerCase()] ||

@@ -42,6 +42,7 @@ const SortingVisualizer = () => {
         insertion: "Insertion Sort",
         merge: "Merge Sort",
         quick: "Quick Sort",
+        heap: "Heap Sort",
       };
       const formattedAlgo =
         sortSlugMap[algorithm.toLowerCase()] ||

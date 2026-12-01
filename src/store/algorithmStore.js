@@ -16,8 +16,14 @@ const useAlgorithmStore = create((set, get) => ({
       "Insertion Sort",
       "Merge Sort",
       "Quick Sort",
+      "Heap Sort",
     ],
-    Searching: ["Linear Search", "Binary Search"],
+    Searching: [
+      "Linear Search",
+      "Binary Search",
+      "Jump Search",
+      "Interpolation Search",
+    ],
     Graph: [
       "BFS",
       "DFS",
@@ -31,8 +37,8 @@ const useAlgorithmStore = create((set, get) => ({
     "Tree Algorithms": [
       "Tree Traversals",
       "Binary Search Tree",
-      // "AVL Tree",
-      // "Red-Black Tree",
+      "AVL Tree",
+      "Red-Black Tree",
     ],
     "Mathematical Algorithms": [
       "GCD (Euclidean)",
@@ -191,8 +197,12 @@ const useAlgorithmStore = create((set, get) => ({
       { length: searchArraySize },
       () => Math.floor(Math.random() * 999) + 1 // Increased range for larger numbers
     );
-    // Only sort for binary search
-    const shouldSort = currentAlgorithm?.toLowerCase().includes("binary");
+    // Sort for binary, jump, and interpolation search
+    const algoLower = currentAlgorithm?.toLowerCase() || "";
+    const shouldSort =
+      algoLower.includes("binary") ||
+      algoLower.includes("jump") ||
+      algoLower.includes("interpolation");
     if (shouldSort) {
       newArray.sort((a, b) => a - b);
     }
@@ -463,9 +473,13 @@ const useAlgorithmStore = create((set, get) => ({
     // Make sure the array contains only numbers
     const processedArray = array.map((num) => Number(num));
 
-    // Sort the array if we're using binary search
+    // Sort the array if we're using binary, jump, or interpolation search
     const { currentAlgorithm } = get();
-    const shouldSort = currentAlgorithm?.toLowerCase().includes("binary");
+    const algoLower = currentAlgorithm?.toLowerCase() || "";
+    const shouldSort =
+      algoLower.includes("binary") ||
+      algoLower.includes("jump") ||
+      algoLower.includes("interpolation");
 
     if (shouldSort) {
       processedArray.sort((a, b) => a - b);

@@ -31,11 +31,11 @@ const App = () => {
     },
     author: {
       "@type": "Person",
-      name: "Atul Mangla",
+      name: "Manasvi Bharti",
     },
     keywords:
       "algorithms, data structures, visualization, sorting, searching, graphs, dynamic programming, educational tool",
-    url: "https://coder-army-algo-arena.vercel.app/",
+    url: "https://code-vision-five.vercel.app/",
     softwareVersion: "1.0.0",
   };
 
@@ -67,9 +67,9 @@ const App = () => {
         <meta property="og:type" content="website" />
         <meta
           property="og:url"
-          content="https://coder-army-algo-arena.vercel.app/"
+          content="https://code-vision-five.vercel.app/"
         />
-        <meta property="og:image" content="/og-image.png" />
+        <meta property="og:image" content="/logo.png" />
 
         {/* Twitter Card Meta Tags */}
         <meta name="twitter:card" content="summary_large_image" />
@@ -78,12 +78,12 @@ const App = () => {
           name="twitter:description"
           content="Interactive algorithm visualization platform for educational purposes."
         />
-        <meta name="twitter:image" content="/twitter-image.png" />
+        <meta name="twitter:image" content="/logo.png" />
 
         {/* Canonical URL */}
         <link
           rel="canonical"
-          href="https://coder-army-algo-arena.vercel.app/"
+          href="https://code-vision-five.vercel.app/"
         />
 
         <script type="application/ld+json">

@@ -118,7 +118,7 @@ const Footer = () => {
         >
           {/* Company Info */}
           <motion.div variants={itemVariants}>
-            <h3 className="mb-3 text-lg font-bold">Algorithm Arena</h3>
+            <h3 className="mb-3 text-lg font-bold">Code Vision</h3>
             <p className="text-sm text-gray-300">
               An interactive platform to visualize and understand algorithms
               through animations and step-by-step explanations.
@@ -300,7 +300,7 @@ const privacyContent = (
   <div className="space-y-4">
     <p>
       This Privacy Policy describes how your personal information is collected,
-      used, and shared when you visit Algorithm Arena.
+      used, and shared when you visit Code Vision.
     </p>
 
     <h4 className="font-semibold text-white">Information We Collect</h4>
@@ -331,7 +331,7 @@ const privacyContent = (
 
 const termsContent = (
   <div className="space-y-4">
-    <p>By using Algorithm Arena, you agree to these Terms of Service.</p>
+    <p>By using Code Vision, you agree to these Terms of Service.</p>
 
     <h4 className="font-semibold text-white">Use License</h4>
     <p>
@@ -341,22 +341,22 @@ const termsContent = (
 
     <h4 className="font-semibold text-white">Disclaimer</h4>
     <p>
-      The materials on Algorithm Arena are provided on an &apos;as is&apos;
-      basis. Algorithm Arena makes no warranties, expressed or implied, and
+      The materials on Code Vision are provided on an &apos;as is&apos;
+      basis. Code Vision makes no warranties, expressed or implied, and
       hereby disclaims and negates all other warranties.
     </p>
 
     <h4 className="font-semibold text-white">Limitations</h4>
     <p>
-      In no event shall Algorithm Arena or its suppliers be liable for any
+      In no event shall Code Vision or its suppliers be liable for any
       damages arising out of the use or inability to use the materials on
-      Algorithm Arena.
+      Code Vision.
     </p>
 
     <h4 className="font-semibold text-white">Revisions</h4>
     <p>
-      The materials appearing on Algorithm Arena could include technical,
-      typographical, or photographic errors. Algorithm Arena does not warrant
+      The materials appearing on Code Vision could include technical,
+      typographical, or photographic errors. Code Vision does not warrant
       that any of the materials on its website are accurate, complete, or
       current.
     </p>

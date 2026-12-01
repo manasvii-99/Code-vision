@@ -4,19 +4,19 @@ import PropTypes from "prop-types"; // Add PropTypes import
 
 const Seo = ({ title, description, keywords, image }) => {
   const location = useLocation();
-  const baseUrl = "https://coder-army-algo-arena.vercel.app";
+  const baseUrl = "https://code-vision-five.vercel.app";
   const url = `${baseUrl}${location.pathname}`;
 
   // Default values
-  const defaultTitle = "Algorithm Arena - Interactive Algorithm Visualization";
+  const defaultTitle = "Code Vision - Interactive Algorithm Visualization";
   const defaultDescription =
     "Visualize and learn algorithms through interactive animations. Compare algorithm performance in real-time with our unique Race Mode.";
   const defaultKeywords =
     "algorithms, data structures, visualization, sorting, searching, graphs, educational tool";
-  const defaultImage = "/og-image.png";
+  const defaultImage = "/logo.png";
 
   // Use provided values or defaults
-  const pageTitle = title ? `${title} | Algorithm Arena` : defaultTitle;
+  const pageTitle = title ? `${title} | Code Vision` : defaultTitle;
   const pageDescription = description || defaultDescription;
   const pageKeywords = keywords || defaultKeywords;
   const pageImage = `${baseUrl}${image || defaultImage}`;

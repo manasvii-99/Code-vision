@@ -10,7 +10,7 @@ const FAQ = () => {
       id: "what-is",
       question: "What is Code Vision?",
       answer:
-        "Algorithm Arena is an interactive platform designed for visualizing and learning about various algorithms and data structures through animated visualizations and real-time comparisons.",
+        "Code Vision is an interactive platform designed for visualizing and learning about various algorithms and data structures through animated visualizations and real-time comparisons.",
     },
     {
       id: "race-mode",
@@ -63,8 +63,8 @@ const FAQ = () => {
 
       <Seo
         title="Frequently Asked Questions"
-        description="Find answers to common questions about Algorithm Arena, features, and how to use the platform"
-        keywords="algorithm FAQ, algorithm questions, AlgoArena help, algorithm visualization help"
+        description="Find answers to common questions about Code Vision, features, and how to use the platform"
+        keywords="algorithm FAQ, algorithm questions, Code Vision help, algorithm visualization help"
       />
 
       <h2 className="mb-6 text-2xl font-bold text-center text-white">

@@ -34,6 +34,7 @@ const SortingVisualizer = () => {
   const [showSettingsSidebar, setShowSettingsSidebar] = useState(false);
 
   useEffect(() => {
+    let timeoutId;
     if (algorithm) {
       const sortSlugMap = {
         bubble: "Bubble Sort",
@@ -57,7 +58,7 @@ const SortingVisualizer = () => {
       const defaultSize = screenWidth < 640 ? 15 : screenWidth < 1024 ? 20 : 36;
 
       // Use timeout to ensure this happens after algorithm is set
-      setTimeout(() => {
+      timeoutId = setTimeout(() => {
         setArraySize(defaultSize);
         setCustomSize(defaultSize);
       }, 100);
@@ -69,6 +70,9 @@ const SortingVisualizer = () => {
     }
 
     setIsSorting(false);
+    return () => {
+      if (timeoutId) clearTimeout(timeoutId);
+    };
   }, [algorithm]); // Only run when algorithm changes
 
   // Handle window resize to maintain correct default sizes

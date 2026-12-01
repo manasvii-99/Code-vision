@@ -29,7 +29,6 @@ const BacktrackingVisualizer = () => {
   } = useBacktrackingStore();
 
   useEffect(() => {
-    console.log("Current backtracking algorithm:", algorithm);
     if (algorithm) {
       startAlgorithm(algorithm);
     }
@@ -49,19 +48,15 @@ const BacktrackingVisualizer = () => {
 
   const handleStartPauseResume = () => {
     if (isPlaying) {
-      console.log("Pause button clicked");
       pauseAlgorithm();
     } else if (isPaused) {
-      console.log("Resume button clicked");
       resumeAlgorithm();
     } else {
-      console.log("Start button clicked");
       runAlgorithm(algorithm);
     }
   };
 
   const handleReset = () => {
-    console.log("Reset button clicked");
     resetAlgorithm();
   };
 

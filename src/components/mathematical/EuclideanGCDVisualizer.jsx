@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import { gsap } from 'gsap';
 
 const EuclideanGCDVisualizer = ({ num1, num2, isAnimating, speed, onComplete }) => {

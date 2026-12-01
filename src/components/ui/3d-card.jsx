@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useState, useMemo } from "react";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import PropTypes from "prop-types"; // Add PropTypes import
 
 // Create context for the card

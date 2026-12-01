@@ -18,11 +18,6 @@ const GreedyVisualizer = () => {
   } = useGreedyStore();
 
   useEffect(() => {
-    // Only log once during initial mount or algorithm change
-    if (process.env.NODE_ENV === "development") {
-      console.log("Algorithm initialized:", algorithm);
-    }
-
     if (algorithm) {
       startAlgorithm(algorithm);
     }

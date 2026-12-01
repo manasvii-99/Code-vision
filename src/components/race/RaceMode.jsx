@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from "react";
-import { motion } from "framer-motion";
+import { motion } from "motion/react";
 import Footer from "../Footer";
 
 // Move PlayIcon component outside of the main component to avoid nesting issue

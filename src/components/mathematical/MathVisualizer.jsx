@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useParams } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { motion } from 'motion/react';
 import { gsap } from 'gsap';
 import EuclideanGCDVisualizer from './EuclideanGCDVisualizer';
 import SieveOfEratosthenesVisualizer from './SieveOfEratosthenesVisualizer';

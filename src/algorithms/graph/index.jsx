@@ -402,6 +402,5 @@ export const getGraphAlgorithm = (name) => {
   }
 
   const key = name.toLowerCase().replace(/[^a-z]/g, '')
-  console.log('Looking for algorithm:', key)
   return algorithms[key]
 }

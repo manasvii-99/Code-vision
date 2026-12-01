@@ -1,18 +1,20 @@
+import { lazy, Suspense } from "react";
 import { Routes, Route, Link } from "react-router-dom";
 import { Helmet } from "react-helmet";
 import Layout from "./components/Layout";
-import Home from "./components/Home";
-import SortingVisualizer from "./components/sorting/SortingVisualizer";
-import SearchVisualizer from "./components/searching/SearchVisualizer";
-import GraphVisualizer from "./components/graph/GraphVisualizer";
-import DPVisualizer from "./components/dp/DPVisualizer";
-import GreedyVisualizer from "./components/greedy/GreedyVisualizer";
-import BacktrackingVisualizer from "./components/backtracking/BacktrackingVisualizer";
-import TreeVisualizer from "./components/tree/TreeVisualizer";
-import MathVisualizer from "./components/mathematical/MathVisualizer";
 import ErrorBoundary from "./components/ErrorBoundary";
-import RaceMode from "./components/race/RaceMode";
-import Faq from "./components/FAQ"; // Add this import
+
+const Home = lazy(() => import("./components/Home"));
+const SortingVisualizer = lazy(() => import("./components/sorting/SortingVisualizer"));
+const SearchVisualizer = lazy(() => import("./components/searching/SearchVisualizer"));
+const GraphVisualizer = lazy(() => import("./components/graph/GraphVisualizer"));
+const DPVisualizer = lazy(() => import("./components/dp/DPVisualizer"));
+const GreedyVisualizer = lazy(() => import("./components/greedy/GreedyVisualizer"));
+const BacktrackingVisualizer = lazy(() => import("./components/backtracking/BacktrackingVisualizer"));
+const TreeVisualizer = lazy(() => import("./components/tree/TreeVisualizer"));
+const MathVisualizer = lazy(() => import("./components/mathematical/MathVisualizer"));
+const RaceMode = lazy(() => import("./components/race/RaceMode"));
+const Faq = lazy(() => import("./components/FAQ"));
 
 const App = () => {
   // Enhanced structured data for SEO
@@ -91,7 +93,14 @@ const App = () => {
         </script>
       </Helmet>
       <ErrorBoundary>
-        <Routes>
+        <Suspense
+          fallback={
+            <div className="flex items-center justify-center min-h-[70vh] text-sky-400">
+              Loading visualizer...
+            </div>
+          }
+        >
+          <Routes>
           <Route path="/" element={<Layout />}>
             <Route index element={<Home />} />
             <Route path="sorting/:algorithm" element={<SortingVisualizer />} />
@@ -137,7 +146,8 @@ const App = () => {
               }
             />
           </Route>
-        </Routes>
+          </Routes>
+        </Suspense>
       </ErrorBoundary>
     </div>
   );
